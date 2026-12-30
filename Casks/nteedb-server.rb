@@ -3,16 +3,16 @@ cask "nteedb-server" do
   version "0.6.1"
 
   on_macos do
-    sha256 "71b7f52b8bec5d2b1e56c2096a4b2593c5f486716d12b06bf26bb744d2f0650b"
+    sha256 "91847d0a44542fe17b38436c294f0cf3157b11e73a9ae466f8ec0ecb765c4f43"
     url "https://github.com/nickooan/ntee-db/releases/download/v#{version}/nteedb-server_#{version}_darwin_all.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "174ad8ab2c82178e944348ea5e351f5d1b4ba0c90aa7a2da4a24dc9a18daaad9"
+      sha256 "496dc32db08c643862499e09f8f4b25e81d7428365e108cababd472076ba7b89"
       url "https://github.com/nickooan/ntee-db/releases/download/v#{version}/nteedb-server_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "33cdc5e9bd7d68b4dbbc217e30db272d98b271e429509bb5a4728fc229204d33"
+      sha256 "5540aa49875c1ad165339f31da3fa6e0aef3b718839d936ef89aef0adc7cce4e"
       url "https://github.com/nickooan/ntee-db/releases/download/v#{version}/nteedb-server_#{version}_linux_amd64.tar.gz"
     end
   end
